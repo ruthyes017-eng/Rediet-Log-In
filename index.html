@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Authentication</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="auth-container">
+        <!-- Background decorative elements -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        
+        <div class="auth-box">
+            <!-- Toast Notification Container -->
+            <div id="toast-container"></div>
+            
+            <!-- Forms Container -->
+            <div class="auth-forms" id="auth-forms">
+                <!-- Sign In Form -->
+                <form id="signin-form" class="form active">
+                    <h2>Sign In</h2>
+                    <p class="subtitle">Welcome back! Please enter your details.</p>
+                    
+                    <div class="input-group">
+                        <i class='bx bx-envelope'></i>
+                        <input type="email" id="signin-email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class='bx bx-lock-alt'></i>
+                        <input type="password" id="signin-password" placeholder="Password" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#" class="forgot-pass">Forgot password?</a>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Sign In</button>
+                    
+                    <p class="toggle-text">
+                        Don't have an account? <a href="#" id="to-signup">Sign up</a>
+                    </p>
+                </form>
+
+                <!-- Sign Up Form -->
+                <form id="signup-form" class="form">
+                    <h2>Create Account</h2>
+                    <p class="subtitle">Join us today! It takes only a few steps.</p>
+                    
+                    <div class="input-group">
+                        <i class='bx bx-user'></i>
+                        <input type="text" id="signup-name" placeholder="Username" required>
+                    </div>
+                    <div class="input-group">
+                        <i class='bx bx-envelope'></i>
+                        <input type="email" id="signup-email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class='bx bx-lock-alt'></i>
+                        <input type="password" id="signup-password" placeholder="Password" required>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Sign Up</button>
+                    
+                    <p class="toggle-text">
+                        Already have an account? <a href="#" id="to-signin">Sign in</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
